@@ -20,7 +20,8 @@ const models = [
   { id: "RTK2027_v13", src: "/lab/models/rtk2027_v13.glb", iosSrc: "/lab/models/rtk2027_v13.usdz", name: { ru: "Ростелеком 2027, v13", en: "RTK 2027, v13" }, size: "9 MB" },
   { id: "RTK2027_v15", src: "/lab/models/rtk2027_v15.glb", iosSrc: "/lab/models/rtk2027_v15.usdz", name: { ru: "Ростелеком 2027, v15", en: "RTK 2027, v15" }, size: "4 MB" },
   { id: "RTK2027_v16", src: "/lab/models/rtk2027_v16.glb", iosSrc: "/lab/models/rtk2027_v16.usdz", name: { ru: "Ростелеком 2027, v16", en: "RTK 2027, v16" }, size: "4 MB" },
-  { id: "RTK2027_v17", src: "/lab/models/rtk2027_v17.glb", iosSrc: "/lab/models/rtk2027_v17.usdz", name: { ru: "Ростелеком 2027, v17", en: "RTK 2027, v17" }, size: "5 MB" }
+  { id: "RTK2027_v17", src: "/lab/models/rtk2027_v17.glb", iosSrc: "/lab/models/rtk2027_v17.usdz", name: { ru: "Ростелеком 2027, v17", en: "RTK 2027, v17" }, size: "5 MB" },
+  { id: "RTK2027_v19", src: "/lab/models/rtk2027_v19.glb", iosSrc: "/lab/models/rtk2027_v19.usdz", name: { ru: "Ростелеком 2027, v19", en: "RTK 2027, v19" }, size: "4 MB" }
 ];
 
 const copy = {
