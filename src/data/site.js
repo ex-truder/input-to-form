@@ -14,7 +14,7 @@ export const site = {
   socials: [
     {
       label: "Instagram",
-      href: "https://www.instagram.com/ex.truder",
+      href: "https://www.instagram.com/kustart.pro",
       icon: "instagram",
     },
     {
